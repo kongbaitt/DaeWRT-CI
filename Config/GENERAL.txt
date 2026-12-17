@@ -1,6 +1,14 @@
 #科学插件调整
 #CONFIG_PACKAGE_luci-app-homeproxy=y
-CONFIG_PACKAGE_luci-app-dae=y
+#CONFIG_PACKAGE_luci-app-dae=y
+
+#预装运行依赖，方便刷机后单独安装 openwrt-daede
+CONFIG_PACKAGE_ca-bundle=y
+CONFIG_PACKAGE_kmod-sched-core=y
+CONFIG_PACKAGE_kmod-sched-bpf=y
+CONFIG_PACKAGE_v2ray-geoip=y
+CONFIG_PACKAGE_v2ray-geosite=y
+CONFIG_PACKAGE_ucode-mod-socket=y
 
 #增加插件
 CONFIG_PACKAGE_luci-app-autoreboot=y
